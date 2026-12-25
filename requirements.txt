@@ -1,0 +1,2 @@
+numpy
+mlx; platform_system == "Darwin" and platform_machine == "arm64"

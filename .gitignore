@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.dylib
+primitive_gpu_*.txt
+primitive_fft_*.txt
+*summary.txt
+comparison.txt

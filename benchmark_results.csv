@@ -1,0 +1,4 @@
+degree,candidates,primitive_count,metal_direct_seconds,mlx_fft_seconds,speedup
+15,16384,1800,237.554,101.571,2.339
+16,32768,2048,1827.805,377.196,4.846
+total,49152,3848,2065.358,478.767,4.314
